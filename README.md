@@ -30,6 +30,6 @@ A third-person sci-fi shooter built in Unreal Engine 5.6 with C++ and Blueprints
 
 ## Build & Run
 Open `ShooterSam.uproject` in Unreal Engine 5.6, or build via CLI:
-```powershell
-& "E:\Yash\Unreal\Engine\UE_5.6\Engine\Build\BatchFiles\Build.bat" ShooterSamEditor Win64 Development -Project="E:\Yash\Unreal\Projects\ShooterSam_Completed\ShooterSam.uproject" -WaitMutex -NoHotReload
+```bash
+"<UE_5.6_PATH>/Engine/Build/BatchFiles/Build.bat" ShooterSamEditor Win64 Development -Project="<REPO_PATH>/ShooterSam.uproject" -WaitMutex -NoHotReload
 ```
